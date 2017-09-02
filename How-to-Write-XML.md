@@ -1,4 +1,4 @@
-# **How to Edit XML**
+# **How to Write XML**
 XML stands for eXtensible Markup Language. It's designed to store and transport data as well as be both human- and machine-readable.
 
 Your XML file should always start with this line:

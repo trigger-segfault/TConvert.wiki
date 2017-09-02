@@ -20,7 +20,10 @@ All the features available in TConvert and how they work. TConvert comes in two 
 TConvert is picky with file extensions because it needs that information to determine how to process a file. These are the only file extensions TConvert will pay attention to.
 * **Extraction:** .xnb, .xwb
 * **Conversion:** .png, .bmp, .jpg, .wav
-* **Scripts:** .xml 
+* **Scripts:** .xml
+
+### Wave Bank Song Names
+If TConvert has not been updated for the latest version of Terraria, any new songs added to the wave bank will be labeled <u>##_Unknown.wav</u>. If you would like to fix this or rename any of the previous output songs, then create the file <u>WaveBank.txt</u> and store it in your executable directory, Terraria program directory, or Terraria save directory. The current wave bank list can [be found here](https://github.com/trigger-death/TConvert/blob/master/WaveBank.txt).
 
 ***
 

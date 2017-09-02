@@ -18,7 +18,7 @@ Option|Description
 :-|:-
 `-i --input [filepaths]`|Specify input files & folders.
 `-o --output [filepaths]`|Specify output files & folders.
-`-C --Console` [W]|Don't display a progress window and instead log to the console.
+`-C --Console` [W]|Don't display a progress window and instead use the console.
 `-e --extract`|Sets the mode to extract.
 `-c --convert`|Sets the mode to convert.
 `-b --backup`|Sets the mode to backup.

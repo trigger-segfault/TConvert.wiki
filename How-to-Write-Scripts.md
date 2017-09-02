@@ -1,4 +1,4 @@
-# **How to Make Scripts**
+# **How to Write Scripts**
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

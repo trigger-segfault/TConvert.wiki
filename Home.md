@@ -4,6 +4,9 @@
 
 TConvert is a combination tool for managing Terraria content resources. Convert, extract, backup, and restore. It's the unofficial sequal to TExtract.
 
+
+### [![Get TConvert](http://i.imgur.com/ImqTuVv.png)](https://github.com/trigger-death/TConvert/releases/tag/1.0.0.0)
+
 ***
 
 See the following pages for all the information you'll need on Terraria Midi Player.

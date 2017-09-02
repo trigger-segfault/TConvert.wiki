@@ -15,6 +15,7 @@ See the following pages for all the information you'll need on Terraria Midi Pla
 
 ### Other Pages
 * **[[Features & Tips]]**
+* **[[Command Line Options]]**
 * **[[Runtime Requirements]]**
 * **[[FAQ]]**
 * **[[Known Bugs]]**

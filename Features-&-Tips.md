@@ -1,6 +1,6 @@
 # **Features & Tips**
 
-All the features available in TConvert and how they work.
+All the features available in TConvert and how they work. TConvert comes in two forms: *Window* form, with UI and basic console support. And *Console* form with better console support but no Window.
 
 ## General Features
 
@@ -16,7 +16,8 @@ All the features available in TConvert and how they work.
 
 ![File Drop](http://i.imgur.com/1tvpZs4.png)
 
-**Supported File Extensions:** TConvert is picky with file extensions because it needs that information to determine how to process a file.
+### Supported File Extensions
+TConvert is picky with file extensions because it needs that information to determine how to process a file. These are the only file extensions TConvert will pay attention to.
 * **Extraction:** .xnb, .xwb
 * **Conversion:** .png, .bmp, .jpg, .wav
 * **Scripts:** .xml 
@@ -71,9 +72,19 @@ All the features available in TConvert and how they work.
 
 ***
 
-## Options
+## File Menu
 
-![Options](http://i.imgur.com/jipjPYI.png)
+![File Menu](http://i.imgur.com/CzapaST.png)
+
+* TConverts file menu comes with two quality of life features.
+* You can choose to launch Terraria, assuming your Content folder is a subfolder of the Terraria directory.
+* Or you can choose to open the Terraria folder, assuming your Content folder is a subfolder of the Terraria directory.
+
+***
+
+## Options Menu
+
+![Options Menu](http://i.imgur.com/jipjPYI.png)
 
 * Enable or disable image compression. Terraria normally has it's images compressed. The tradeoff is compression takes longer.
 * Choose to play a sound when the process has been completed.
@@ -81,3 +92,11 @@ All the features available in TConvert and how they work.
 * *Window Progress* auto-closes the progress window when used directly from the TConvert UI.
 * *File Drop Progress* auto-closes the progress window when the process was initiated from files dropped into the TConvert window.
 * *Cmd Line Progress* auto-closes the progress window when the process was initiated through Windows Shell *(I.E. Open With)* or the command line.
+
+***
+
+## Error Log
+
+![Error Log](http://i.imgur.com/cw7Y8Zp.png)
+
+Anytime errors or warnings occur during a process, an error log will appear after the process is finished to tell you what when wrong. The same error log will also be written to `TConvert-ErrorLog.txt` in the same directory as your executable.

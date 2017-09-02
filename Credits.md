@@ -4,6 +4,7 @@ Below are all the resources used to create TConvert.
 ### Resources Used
 
 * [Fugue Icon Pack](http://p.yusukekamiyamane.com/) used for most of the program's icons.
+* Wave bank song conversion thanks to [FFmpeg](https://github.com/FFmpeg/FFmpeg) which is under GNU Lesser General Public License version 2.1.
 
 ### Code & Libraries Used
 

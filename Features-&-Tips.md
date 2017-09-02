@@ -61,6 +61,10 @@ TConvert is picky with file extensions because it needs that information to dete
 * Select a Backup folder to send the backup to or restore from.
 * Press *Use Terraria* to use Terraria's Content folder as the Content folder.
 
+### Backup vs. Restore
+
+Backup will take all files in the directory and copy them over to the Backup directory no matter what. Restore will only copy the file back to the Content directory if the file size or last modified date is different.
+
 ***
 
 ## Script Tab

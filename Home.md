@@ -2,7 +2,7 @@
 
 ![Window Preview](http://i.imgur.com/2JHAAg8.png)
 
-TConvert is a combination tool for managing Terraria content resources. Convert, extract, backup, and restore. It's the unofficial sequal to TExtract.
+TConvert is a combination tool for managing Terraria content resources. Convert, extract, backup, and restore. It's the unofficial sequel to TExtract.
 
 
 ### [![Get TConvert](http://i.imgur.com/4BGRFF0.png)](https://github.com/trigger-death/TConvert/releases/tag/1.0.1.0)

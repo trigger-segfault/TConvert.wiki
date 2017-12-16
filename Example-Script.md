@@ -18,7 +18,7 @@ Below is an example of what a script may look like. The primary use is convertin
     <Output Path="Images"/>
 
     <File Path="NewLogo.png"  OutPath="Logo"/>
-    <!--This single mage will not be compressed-->
+    <!--This single image will not be compressed-->
     <File Path="NewLogo2.png" OutPath="Logo2" Compress="False"/>
 
     <!--Folders can have subfolders-->

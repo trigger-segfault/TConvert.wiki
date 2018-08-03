@@ -38,6 +38,7 @@ Elements|Description
 :-|:-
 Output|Append to the previous element's output path or start a new one if one hasn't been specified yet.
 Compress|Specify if preceding image files will be compressed or not.
+Premultiply|Specify if alpha is premultiplied for images when converted to XNB.
 Folder|Specify a folder or subfolder to convert and extract files from.
 File|Specify a file to convert or extract.
 Backup|Backup to the current output path.
@@ -60,11 +61,13 @@ Attributes|Description
 Path *(Required)*|Specify the path of the input file, relative to the current folder path.
 OutPath|Specify a single path of the output file, relative to the current output path.
 Compress|Specify if the file should be compressed. (Image files only)
+Premultiply|Specify if alpha is premultiplied. (Image files only)
 
 Elements|Description
 :-|:-
 Output|Append to the output path or start a new one if one hasn't been specified yet.
 Compress|Specify if preceding image files will be compressed or not.
+Premultiply|Specify if alpha is premultiplied for images when converted to XNB.
 Out|Specify the path of an output file, relative to the current output path.
 
 ## Out Element
@@ -75,6 +78,7 @@ Attributes|Description
 :-|:-
 Path *(Required)*|Specify the path of the output file, relative to the previous element's output path.
 Compress|Specify if this output file should be compressed. (Image files only)
+Premultiply|Specify if alpha is premultiplied. (Image files only)
 
 ## Backup Element
 
@@ -99,3 +103,11 @@ Change the default compress setting for converted images.
 Attributes|Description
 :-|:-
 Value *(Required)*|Specify *True* or *False* to determine if preceding image files will be compressed.
+
+## Premultiply Element
+
+Change the default compress setting for converted images.
+
+Attributes|Description
+:-|:-
+Value *(Required)*|Specify *True* or *False* to determine if preceding image files will have their alpha premultiplied.

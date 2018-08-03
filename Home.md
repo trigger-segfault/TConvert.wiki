@@ -17,7 +17,7 @@ See the following pages for all the information you'll need on Terraria Midi Pla
 3. **[[Example Script]]**
 
 ### Other Pages
-* **[[Features & Tips]]**
+* **[[Features and Tips]]**
 * **[[Command Line Usage]]**
 * **[[Runtime Requirements]]**
 * **[[Known Bugs]]**
